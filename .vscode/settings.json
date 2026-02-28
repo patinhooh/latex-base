@@ -1,0 +1,21 @@
+{
+  // Configure LaTeX Workshop to use latexmk and run from workspace root.
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": ["-pdf", "-interaction=nonstopmode", "-file-line-error", "%DOC%"],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk",
+      "tools": ["latexmk"]
+    }
+  ],
+  // Build from workspace root so .latexmkrc and build/ are used
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.rootFile.useSubFile": false,
+  "latex-workshop.latex.clean.fileTypes": [".aux", ".bbl", ".blg", ".brf", ".log", ".fls", ".fdb_latexmk", ".synctex.gz", ".toc", ".lof", ".lot"],
+}
